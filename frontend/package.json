@@ -19,9 +19,9 @@
     "@floating-ui/react": "^0.27.6",
     "@headlessui/react": "^2.1.2",
     "@heroicons/react": "^2.1.5",
-    "axios": "^1.15.2",
+    "axios": "^1.22.0",
     "date-fns": "^3.6.0",
-    "next": "16.2.10",
+    "next": "16.2.11",
     "react": "^18",
     "react-dom": "^18",
     "react-hot-toast": "^2.5.2"
@@ -35,16 +35,16 @@
     "@types/react": "^18",
     "@types/react-dom": "^18",
     "@vitejs/plugin-react": "^6.0.1",
-    "@vitest/coverage-v8": "^4.1.4",
+    "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^9",
-    "eslint-config-next": "16.2.10",
+    "eslint-config-next": "16.2.11",
     "eslint-plugin-tailwindcss": "^3.18.0",
     "jsdom": "^29.0.2",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
     "typescript": "^5",
-    "vite": "^8.0.16",
-    "vitest": "^4.1.4"
+    "vite": "^8.4.4",
+    "vitest": "^4.1.12"
   },
   "pnpm": {
     "overrides": {
@@ -53,10 +53,11 @@
       "flatted": "^3.4.2",
       "picomatch": "^4.0.4",
       "form-data": "^4.0.6",
-      "undici": "^7.28.0",
-      "brace-expansion": "^2.0.3",
-      "postcss": "^8.5.10",
-      "js-yaml": "^4.2.0"
+      "undici": "^7.30.5",
+      "brace-expansion": "^2.1.8",
+      "postcss": "^8.5.35",
+      "js-yaml": "^4.3.3",
+      "cross-spawn": "^7.1.1"
     }
   }
 }
